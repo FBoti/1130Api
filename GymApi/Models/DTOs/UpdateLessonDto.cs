@@ -1,6 +1,5 @@
 namespace GymApi.Models.DTOs
 {
-    // Meglévő óra módosításakor a kérés törzse
     public class UpdateLessonDto
     {
         public string? Name { get; set; }
