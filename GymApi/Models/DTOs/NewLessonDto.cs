@@ -1,6 +1,5 @@
 namespace GymApi.Models.DTOs
 {
-    // Új óra létrehozásakor a kérés törzse
     public class NewLessonDto
     {
         public string? Name { get; set; }
